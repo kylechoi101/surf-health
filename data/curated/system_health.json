@@ -1,9 +1,9 @@
 {
-  "pipeline_freshness": "2026-12-03T17:15:08+00:00",
+  "pipeline_freshness": "2026-12-03T18:19:26.785663+00:00",
   "source_freshness": {
-    "beaches": "2026-12-03T17:15:08+00:00",
-    "observations": "2026-12-03T17:15:08+00:00",
-    "advisories": "2026-12-03T17:15:08+00:00"
+    "beaches": "2026-12-03T17:41:52+00:00",
+    "observations": "2026-12-03T17:41:52+00:00",
+    "advisories": "2026-12-03T17:41:52+00:00"
   },
   "model_registry": {
     "production_model": "xgb-undersample-ensemble-curated-v0",
@@ -24,197 +24,197 @@
     ],
     "spatial_backtest_strategy": "shortlist",
     "production_metrics": {
-      "aucpr": 0.72258609415575,
-      "brier": 0.06556760576594947,
-      "log_loss": 0.2323812412505993,
-      "calibration_slope": 0.9192089564117762,
-      "precision_at_80_recall": 0.423992673992674,
+      "aucpr": 0.7129290437482413,
+      "brier": 0.06719083709158953,
+      "log_loss": 0.23653583296711997,
+      "calibration_slope": 0.9343126243783958,
+      "precision_at_80_recall": 0.4180473372781065,
       "sensitivity_at_spec_0.87": {
-        "sensitivity": 0.7672811059907834,
-        "specificity": 0.8701700154559505,
-        "threshold": 0.11661796771745124
+        "sensitivity": 0.7609065155807365,
+        "specificity": 0.8719517681994061,
+        "threshold": 0.13250087887891576
       }
     },
     "validation_metrics": {
-      "aucpr": 0.8169561991690344,
-      "brier": 0.07184640520512044,
-      "log_loss": 0.2503804815272491,
-      "calibration_slope": 0.9342048475763587,
-      "precision_at_80_recall": 0.5986062717770034
+      "aucpr": 0.83744774094445,
+      "brier": 0.06933654259375649,
+      "log_loss": 0.24038328484634605,
+      "calibration_slope": 1.0554835490496197,
+      "precision_at_80_recall": 0.6424418604651163
     },
     "temporal_validation_metrics": {
-      "aucpr": 0.8169561991690344,
-      "brier": 0.07184640520512044,
-      "log_loss": 0.2503804815272491,
-      "calibration_slope": 0.9342048475763587,
-      "precision_at_80_recall": 0.5986062717770034
+      "aucpr": 0.83744774094445,
+      "brier": 0.06933654259375649,
+      "log_loss": 0.24038328484634605,
+      "calibration_slope": 1.0554835490496197,
+      "precision_at_80_recall": 0.6424418604651163
     },
     "spatial_metrics": {
       "spatial_beach_persistence": {
-        "aucpr": 0.7839853217872089,
-        "brier": 0.17119409109560935,
-        "log_loss": 2.3651346017963504,
-        "calibration_slope": 0.17109833099530147,
-        "precision_at_80_recall": 0.8356962822936358,
+        "aucpr": 0.783615614454122,
+        "brier": 0.17171468439628992,
+        "log_loss": 2.372326863517714,
+        "calibration_slope": 0.17070420129796793,
+        "precision_at_80_recall": 0.8355667665142676,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.621778604912078,
-        "aucpr_ci_high": 0.8834837228656643
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.6215362193896313,
+        "aucpr_ci_high": 0.8831351320369885
       },
       "spatial_county_persistence": {
-        "aucpr": 0.4735878281248407,
-        "brier": 0.1376311491089954,
-        "log_loss": 1.9014454559873601,
-        "calibration_slope": 0.1595780778121499,
-        "precision_at_80_recall": 0.18866341951528173,
+        "aucpr": 0.4723945355588753,
+        "brier": 0.1380155944846625,
+        "log_loss": 1.9067567647494,
+        "calibration_slope": 0.15915122660643818,
+        "precision_at_80_recall": 0.1886609594572767,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.11577026499481226,
-        "aucpr_ci_high": 0.6618771436967621
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.11516784633282783,
+        "aucpr_ci_high": 0.6607273304452493
       },
       "spatial_beach_xgb_undersample_ensemble": {
-        "aucpr": 0.9446728280558984,
-        "brier": 0.10056432967679242,
-        "log_loss": 0.32767904647301366,
-        "calibration_slope": 0.8765905628885063,
-        "precision_at_80_recall": 0.9160057678442682,
+        "aucpr": 0.9449210263465194,
+        "brier": 0.10031088748338111,
+        "log_loss": 0.3268434785751368,
+        "calibration_slope": 0.8848663247065935,
+        "precision_at_80_recall": 0.9166666666666666,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.8616950617371681,
-        "aucpr_ci_high": 0.9774081785991359,
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.8625794564897661,
+        "aucpr_ci_high": 0.9774902527552615,
         "sensitivity_at_spec_0.87": {
-          "sensitivity": 0.8434152488972905,
-          "specificity": 0.8769916052766832,
-          "threshold": 0.43478259444236755
+          "sensitivity": 0.8467475192943771,
+          "specificity": 0.8711004456633528,
+          "threshold": 0.43589743971824646
         }
       },
       "spatial_county_xgb_undersample_ensemble": {
-        "aucpr": 0.6846357483553116,
-        "brier": 0.10501014934185589,
-        "log_loss": 0.33116222652741073,
-        "calibration_slope": 1.2428915445143465,
-        "precision_at_80_recall": 0.5700271573463394,
+        "aucpr": 0.6849023446300948,
+        "brier": 0.105688920918323,
+        "log_loss": 0.33350193433012987,
+        "calibration_slope": 1.2580261029263773,
+        "precision_at_80_recall": 0.5758287215607356,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.3967383082513065,
-        "aucpr_ci_high": 0.8041863386989703,
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.3963721047084217,
+        "aucpr_ci_high": 0.8064357540435694,
         "sensitivity_at_spec_0.87": {
-          "sensitivity": 0.782310272209656,
-          "specificity": 0.8737848229831688,
-          "threshold": 0.1366906464099884
+          "sensitivity": 0.787593399750934,
+          "specificity": 0.8709753316561997,
+          "threshold": 0.1269841343164444
         }
       },
       "spatial_beach_hist_gbm": {
-        "aucpr": 0.9412109143550503,
-        "brier": 0.10568803724917396,
-        "log_loss": 0.3431871272458858,
-        "calibration_slope": 0.8464829960369331,
-        "precision_at_80_recall": 0.9039658545260537,
+        "aucpr": 0.9408748720468089,
+        "brier": 0.10488462060517253,
+        "log_loss": 0.33990357243624225,
+        "calibration_slope": 0.8547959835646977,
+        "precision_at_80_recall": 0.9050991501416431,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.8530202808354215,
-        "aucpr_ci_high": 0.9763625913699912
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.8540353051332377,
+        "aucpr_ci_high": 0.9758912885630363
       },
       "spatial_county_hist_gbm": {
-        "aucpr": 0.6314384604986127,
-        "brier": 0.11608107936030167,
-        "log_loss": 0.36588445943715503,
-        "calibration_slope": 1.1774723373203353,
-        "precision_at_80_recall": 0.5182820372125505,
+        "aucpr": 0.5877632781474311,
+        "brier": 0.1250933901892959,
+        "log_loss": 0.3898465209461421,
+        "calibration_slope": 1.1506328999231694,
+        "precision_at_80_recall": 0.46063565493018077,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.36866750699035844,
-        "aucpr_ci_high": 0.7324467027622895
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.3746972510663794,
+        "aucpr_ci_high": 0.7018598232521853
       },
       "spatial_beach_hist_gbm_positive_persistence_guard": {
-        "aucpr": 0.8221687726916297,
-        "brier": 0.14684956190189982,
-        "log_loss": 1.3839063828385592,
-        "calibration_slope": 0.2779865200471003,
-        "precision_at_80_recall": 0.8366144783754457,
+        "aucpr": 0.8219971264424859,
+        "brier": 0.14644224264126013,
+        "log_loss": 1.381295298379564,
+        "calibration_slope": 0.2795280815757987,
+        "precision_at_80_recall": 0.8365952159055607,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.687433401747148,
-        "aucpr_ci_high": 0.9022491732615878
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.687365950589563,
+        "aucpr_ci_high": 0.9021377093231004
       },
       "spatial_county_hist_gbm_positive_persistence_guard": {
-        "aucpr": 0.5800924249027353,
-        "brier": 0.12642518384029827,
-        "log_loss": 1.1710305300854253,
-        "calibration_slope": 0.24282654089642097,
-        "precision_at_80_recall": 0.5336343578428857,
+        "aucpr": 0.5779322171167836,
+        "brier": 0.12703295320657967,
+        "log_loss": 1.175488938546295,
+        "calibration_slope": 0.24130710075465245,
+        "precision_at_80_recall": 0.5256689090081432,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.23043239429138115,
-        "aucpr_ci_high": 0.73281343111416
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.22851782513466085,
+        "aucpr_ci_high": 0.7307121597514082
       },
       "spatial_beach_hist_gbm_persistence_blend": {
-        "aucpr": 0.939209072904072,
-        "brier": 0.11610832012671415,
-        "log_loss": 0.3791349635396936,
-        "calibration_slope": 0.6378722173678223,
-        "precision_at_80_recall": 0.8929889298892989,
+        "aucpr": 0.9386678946307774,
+        "brier": 0.11633541184980589,
+        "log_loss": 0.3780107448162983,
+        "calibration_slope": 0.6443399699449166,
+        "precision_at_80_recall": 0.8883089770354906,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.8483569134148811,
-        "aucpr_ci_high": 0.9750187951397391
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.8469452164876969,
+        "aucpr_ci_high": 0.9742909970065665
       },
       "spatial_county_hist_gbm_persistence_blend": {
-        "aucpr": 0.6694641256120147,
-        "brier": 0.0990113462158504,
-        "log_loss": 0.33597419160552555,
-        "calibration_slope": 0.749295596354997,
-        "precision_at_80_recall": 0.5336343578428857,
+        "aucpr": 0.6368895223912437,
+        "brier": 0.10133898256921865,
+        "log_loss": 0.34237973069724265,
+        "calibration_slope": 0.7486400057755842,
+        "precision_at_80_recall": 0.5256689090081432,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.29767164887049263,
-        "aucpr_ci_high": 0.7888757126836614
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.29994369348480415,
+        "aucpr_ci_high": 0.7747028405548994
       },
       "spatial_beach_xgb_undersample_offset": {
-        "aucpr": 0.9072711935953595,
-        "brier": 0.20187634131917293,
-        "log_loss": 0.6048133880741475,
-        "calibration_slope": 1.3731141301045997,
-        "precision_at_80_recall": 0.8383489557638546,
+        "aucpr": 0.9068162175215474,
+        "brier": 0.20042525509390516,
+        "log_loss": 0.5999609425414942,
+        "calibration_slope": 1.371646230764818,
+        "precision_at_80_recall": 0.8348669076569175,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.8060106919376301,
-        "aucpr_ci_high": 0.9579152754988844
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.8042071021171472,
+        "aucpr_ci_high": 0.9567596567368472
       },
       "spatial_county_xgb_undersample_offset": {
-        "aucpr": 0.5076623395121003,
-        "brier": 0.13112434614689725,
-        "log_loss": 0.41164861123323926,
-        "calibration_slope": 1.2296784944862469,
-        "precision_at_80_recall": 0.4173441734417344,
+        "aucpr": 0.5286089050356193,
+        "brier": 0.12963233170070848,
+        "log_loss": 0.4081220379047382,
+        "calibration_slope": 1.2669286703541518,
+        "precision_at_80_recall": 0.44154239454622923,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.30355221225388096,
-        "aucpr_ci_high": 0.6814907980507675
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.29877818310711063,
+        "aucpr_ci_high": 0.7008660272168213
       }
     },
     "deployment_stage": "candidate_ready",
@@ -242,259 +242,259 @@
     },
     "metrics": {
       "hist_gbm_valid": {
-        "aucpr": 0.8144714396005976,
-        "brier": 0.10318906424468392,
-        "log_loss": 0.3333150717242019,
-        "calibration_slope": 1.0225139458151127,
-        "precision_at_80_recall": 0.5977731384829506
+        "aucpr": 0.836812359884476,
+        "brier": 0.09790151475626675,
+        "log_loss": 0.3177520835574428,
+        "calibration_slope": 1.0868890692173914,
+        "precision_at_80_recall": 0.6382671480144404
       },
       "hist_gbm_valid_calibrated": {
-        "aucpr": 0.8127221191627407,
-        "brier": 0.07293118799025443,
-        "log_loss": 0.2548555426323512,
-        "calibration_slope": 0.9125537114472567,
-        "precision_at_80_recall": 0.5834464043419267
+        "aucpr": 0.8320126521537103,
+        "brier": 0.07069165320889888,
+        "log_loss": 0.24529794514688763,
+        "calibration_slope": 1.0225179864915417,
+        "precision_at_80_recall": 0.6238532110091743
       },
       "hist_gbm": {
-        "aucpr": 0.7067196584402345,
-        "brier": 0.06884180708774972,
-        "log_loss": 0.24771819939465242,
-        "calibration_slope": 0.8283252046253122,
-        "precision_at_80_recall": 0.3994823123382226
+        "aucpr": 0.6955353651924722,
+        "brier": 0.06964361806035428,
+        "log_loss": 0.24836595609404913,
+        "calibration_slope": 0.867034704669208,
+        "precision_at_80_recall": 0.37403973509933774
       },
       "hist_gbm_test_active_only": {
-        "aucpr": 0.7338946257425297,
-        "brier": 0.07310589642716238,
-        "log_loss": 0.26107632985322,
-        "calibration_slope": 0.8205395545861955,
-        "precision_at_80_recall": 0.4426340801086219,
-        "n_samples": 10692.0,
-        "n_total_test": 12735.0
+        "aucpr": 0.7229438422722898,
+        "brier": 0.07381732231882158,
+        "log_loss": 0.2608858692379802,
+        "calibration_slope": 0.8618716166069755,
+        "precision_at_80_recall": 0.4142990945988136,
+        "n_samples": 10830.0,
+        "n_total_test": 12878.0
       },
       "xgb_undersample_ensemble_valid": {
-        "aucpr": 0.8204078920750636,
-        "brier": 0.08199596934366074,
-        "log_loss": 0.27626005112735075,
-        "calibration_slope": 1.0303367440202755,
-        "precision_at_80_recall": 0.6057827926657263
+        "aucpr": 0.8431997695171654,
+        "brier": 0.07805502372563888,
+        "log_loss": 0.2645877221543301,
+        "calibration_slope": 1.111919886944616,
+        "precision_at_80_recall": 0.6572490706319702
       },
       "xgb_undersample_ensemble_valid_calibrated": {
-        "aucpr": 0.8169561991690344,
-        "brier": 0.07184640520512044,
-        "log_loss": 0.2503804815272491,
-        "calibration_slope": 0.9342048475763587,
-        "precision_at_80_recall": 0.5986062717770034
+        "aucpr": 0.83744774094445,
+        "brier": 0.06933654259375649,
+        "log_loss": 0.24038328484634605,
+        "calibration_slope": 1.0554835490496197,
+        "precision_at_80_recall": 0.6424418604651163
       },
       "xgb_undersample_offset_valid": {
-        "aucpr": 0.820285889536497,
-        "brier": 0.0812712925626499,
-        "log_loss": 0.274138916430863,
-        "calibration_slope": 0.98539109500866,
-        "precision_at_80_recall": 0.6126961483594865
+        "aucpr": 0.8411473255330497,
+        "brier": 0.07814814362679749,
+        "log_loss": 0.2643970467506893,
+        "calibration_slope": 1.0535502505531913,
+        "precision_at_80_recall": 0.6649135987978964
       },
       "xgb_undersample_offset_valid_calibrated": {
-        "aucpr": 0.8220062090390606,
-        "brier": 0.07046116544934013,
-        "log_loss": 0.2464982615263458,
-        "calibration_slope": 0.9778233808392692,
-        "precision_at_80_recall": 0.6224637681159421
+        "aucpr": 0.8420366163730888,
+        "brier": 0.06829252723572558,
+        "log_loss": 0.23691374976189788,
+        "calibration_slope": 1.1114257312307732,
+        "precision_at_80_recall": 0.6624251497005988
       },
       "xgb_undersample_ensemble": {
-        "aucpr": 0.72258609415575,
-        "brier": 0.06556760576594947,
-        "log_loss": 0.2323812412505993,
-        "calibration_slope": 0.9192089564117762,
-        "precision_at_80_recall": 0.423992673992674,
+        "aucpr": 0.7129290437482413,
+        "brier": 0.06719083709158953,
+        "log_loss": 0.23653583296711997,
+        "calibration_slope": 0.9343126243783958,
+        "precision_at_80_recall": 0.4180473372781065,
         "sensitivity_at_spec_0.87": {
-          "sensitivity": 0.7672811059907834,
-          "specificity": 0.8701700154559505,
-          "threshold": 0.11661796771745124
+          "sensitivity": 0.7609065155807365,
+          "specificity": 0.8719517681994061,
+          "threshold": 0.13250087887891576
         }
       },
       "hist_gbm_regressor_valid": {
-        "rmse": 0.564268017082984
+        "rmse": 0.5610460579515834
       },
       "spatial_beach_persistence": {
-        "aucpr": 0.7839853217872089,
-        "brier": 0.17119409109560935,
-        "log_loss": 2.3651346017963504,
-        "calibration_slope": 0.17109833099530147,
-        "precision_at_80_recall": 0.8356962822936358,
+        "aucpr": 0.783615614454122,
+        "brier": 0.17171468439628992,
+        "log_loss": 2.372326863517714,
+        "calibration_slope": 0.17070420129796793,
+        "precision_at_80_recall": 0.8355667665142676,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.621778604912078,
-        "aucpr_ci_high": 0.8834837228656643
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.6215362193896313,
+        "aucpr_ci_high": 0.8831351320369885
       },
       "spatial_county_persistence": {
-        "aucpr": 0.4735878281248407,
-        "brier": 0.1376311491089954,
-        "log_loss": 1.9014454559873601,
-        "calibration_slope": 0.1595780778121499,
-        "precision_at_80_recall": 0.18866341951528173,
+        "aucpr": 0.4723945355588753,
+        "brier": 0.1380155944846625,
+        "log_loss": 1.9067567647494,
+        "calibration_slope": 0.15915122660643818,
+        "precision_at_80_recall": 0.1886609594572767,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.11577026499481226,
-        "aucpr_ci_high": 0.6618771436967621
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.11516784633282783,
+        "aucpr_ci_high": 0.6607273304452493
       },
       "spatial_beach_xgb_undersample_ensemble": {
-        "aucpr": 0.9446728280558984,
-        "brier": 0.10056432967679242,
-        "log_loss": 0.32767904647301366,
-        "calibration_slope": 0.8765905628885063,
-        "precision_at_80_recall": 0.9160057678442682,
+        "aucpr": 0.9449210263465194,
+        "brier": 0.10031088748338111,
+        "log_loss": 0.3268434785751368,
+        "calibration_slope": 0.8848663247065935,
+        "precision_at_80_recall": 0.9166666666666666,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.8616950617371681,
-        "aucpr_ci_high": 0.9774081785991359,
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.8625794564897661,
+        "aucpr_ci_high": 0.9774902527552615,
         "sensitivity_at_spec_0.87": {
-          "sensitivity": 0.8434152488972905,
-          "specificity": 0.8769916052766832,
-          "threshold": 0.43478259444236755
+          "sensitivity": 0.8467475192943771,
+          "specificity": 0.8711004456633528,
+          "threshold": 0.43589743971824646
         }
       },
       "spatial_county_xgb_undersample_ensemble": {
-        "aucpr": 0.6846357483553116,
-        "brier": 0.10501014934185589,
-        "log_loss": 0.33116222652741073,
-        "calibration_slope": 1.2428915445143465,
-        "precision_at_80_recall": 0.5700271573463394,
+        "aucpr": 0.6849023446300948,
+        "brier": 0.105688920918323,
+        "log_loss": 0.33350193433012987,
+        "calibration_slope": 1.2580261029263773,
+        "precision_at_80_recall": 0.5758287215607356,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.3967383082513065,
-        "aucpr_ci_high": 0.8041863386989703,
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.3963721047084217,
+        "aucpr_ci_high": 0.8064357540435694,
         "sensitivity_at_spec_0.87": {
-          "sensitivity": 0.782310272209656,
-          "specificity": 0.8737848229831688,
-          "threshold": 0.1366906464099884
+          "sensitivity": 0.787593399750934,
+          "specificity": 0.8709753316561997,
+          "threshold": 0.1269841343164444
         }
       },
       "spatial_beach_hist_gbm": {
-        "aucpr": 0.9412109143550503,
-        "brier": 0.10568803724917396,
-        "log_loss": 0.3431871272458858,
-        "calibration_slope": 0.8464829960369331,
-        "precision_at_80_recall": 0.9039658545260537,
+        "aucpr": 0.9408748720468089,
+        "brier": 0.10488462060517253,
+        "log_loss": 0.33990357243624225,
+        "calibration_slope": 0.8547959835646977,
+        "precision_at_80_recall": 0.9050991501416431,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.8530202808354215,
-        "aucpr_ci_high": 0.9763625913699912
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.8540353051332377,
+        "aucpr_ci_high": 0.9758912885630363
       },
       "spatial_county_hist_gbm": {
-        "aucpr": 0.6314384604986127,
-        "brier": 0.11608107936030167,
-        "log_loss": 0.36588445943715503,
-        "calibration_slope": 1.1774723373203353,
-        "precision_at_80_recall": 0.5182820372125505,
+        "aucpr": 0.5877632781474311,
+        "brier": 0.1250933901892959,
+        "log_loss": 0.3898465209461421,
+        "calibration_slope": 1.1506328999231694,
+        "precision_at_80_recall": 0.46063565493018077,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.36866750699035844,
-        "aucpr_ci_high": 0.7324467027622895
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.3746972510663794,
+        "aucpr_ci_high": 0.7018598232521853
       },
       "spatial_beach_hist_gbm_positive_persistence_guard": {
-        "aucpr": 0.8221687726916297,
-        "brier": 0.14684956190189982,
-        "log_loss": 1.3839063828385592,
-        "calibration_slope": 0.2779865200471003,
-        "precision_at_80_recall": 0.8366144783754457,
+        "aucpr": 0.8219971264424859,
+        "brier": 0.14644224264126013,
+        "log_loss": 1.381295298379564,
+        "calibration_slope": 0.2795280815757987,
+        "precision_at_80_recall": 0.8365952159055607,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.687433401747148,
-        "aucpr_ci_high": 0.9022491732615878
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.687365950589563,
+        "aucpr_ci_high": 0.9021377093231004
       },
       "spatial_county_hist_gbm_positive_persistence_guard": {
-        "aucpr": 0.5800924249027353,
-        "brier": 0.12642518384029827,
-        "log_loss": 1.1710305300854253,
-        "calibration_slope": 0.24282654089642097,
-        "precision_at_80_recall": 0.5336343578428857,
+        "aucpr": 0.5779322171167836,
+        "brier": 0.12703295320657967,
+        "log_loss": 1.175488938546295,
+        "calibration_slope": 0.24130710075465245,
+        "precision_at_80_recall": 0.5256689090081432,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.23043239429138115,
-        "aucpr_ci_high": 0.73281343111416
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.22851782513466085,
+        "aucpr_ci_high": 0.7307121597514082
       },
       "spatial_beach_hist_gbm_persistence_blend": {
-        "aucpr": 0.939209072904072,
-        "brier": 0.11610832012671415,
-        "log_loss": 0.3791349635396936,
-        "calibration_slope": 0.6378722173678223,
-        "precision_at_80_recall": 0.8929889298892989,
+        "aucpr": 0.9386678946307774,
+        "brier": 0.11633541184980589,
+        "log_loss": 0.3780107448162983,
+        "calibration_slope": 0.6443399699449166,
+        "precision_at_80_recall": 0.8883089770354906,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.8483569134148811,
-        "aucpr_ci_high": 0.9750187951397391
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.8469452164876969,
+        "aucpr_ci_high": 0.9742909970065665
       },
       "spatial_county_hist_gbm_persistence_blend": {
-        "aucpr": 0.6694641256120147,
-        "brier": 0.0990113462158504,
-        "log_loss": 0.33597419160552555,
-        "calibration_slope": 0.749295596354997,
-        "precision_at_80_recall": 0.5336343578428857,
+        "aucpr": 0.6368895223912437,
+        "brier": 0.10133898256921865,
+        "log_loss": 0.34237973069724265,
+        "calibration_slope": 0.7486400057755842,
+        "precision_at_80_recall": 0.5256689090081432,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.29767164887049263,
-        "aucpr_ci_high": 0.7888757126836614
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.29994369348480415,
+        "aucpr_ci_high": 0.7747028405548994
       },
       "spatial_beach_xgb_undersample_offset": {
-        "aucpr": 0.9072711935953595,
-        "brier": 0.20187634131917293,
-        "log_loss": 0.6048133880741475,
-        "calibration_slope": 1.3731141301045997,
-        "precision_at_80_recall": 0.8383489557638546,
+        "aucpr": 0.9068162175215474,
+        "brier": 0.20042525509390516,
+        "log_loss": 0.5999609425414942,
+        "calibration_slope": 1.371646230764818,
+        "precision_at_80_recall": 0.8348669076569175,
         "folds": 15.0,
         "eligible_groups": 15.0,
-        "heldout_rows": 12185.0,
-        "positive_rate": 0.5209683775901794,
-        "aucpr_ci_low": 0.8060106919376301,
-        "aucpr_ci_high": 0.9579152754988844
+        "heldout_rows": 12183.0,
+        "positive_rate": 0.5211359858512878,
+        "aucpr_ci_low": 0.8042071021171472,
+        "aucpr_ci_high": 0.9567596567368472
       },
       "spatial_county_xgb_undersample_offset": {
-        "aucpr": 0.5076623395121003,
-        "brier": 0.13112434614689725,
-        "log_loss": 0.41164861123323926,
-        "calibration_slope": 1.2296784944862469,
-        "precision_at_80_recall": 0.4173441734417344,
+        "aucpr": 0.5286089050356193,
+        "brier": 0.12963233170070848,
+        "log_loss": 0.4081220379047382,
+        "calibration_slope": 1.2669286703541518,
+        "precision_at_80_recall": 0.44154239454622923,
         "folds": 6.0,
         "eligible_groups": 6.0,
-        "heldout_rows": 67957.0,
-        "positive_rate": 0.18866342306137085,
-        "aucpr_ci_low": 0.30355221225388096,
-        "aucpr_ci_high": 0.6814907980507675
+        "heldout_rows": 68101.0,
+        "positive_rate": 0.18866096436977386,
+        "aucpr_ci_low": 0.29877818310711063,
+        "aucpr_ci_high": 0.7008660272168213
       },
       "two_tier_diagnostics": {
         "temporal": {
-          "within_beach_auroc": 0.6704677124696473,
-          "n_beaches": 202.0,
-          "n_rows": 6929.0,
+          "within_beach_auroc": 0.6789621537467192,
+          "n_beaches": 206.0,
+          "n_rows": 7093.0,
           "by_lag": {
             "lag_0_3d": {
-              "within_beach_auroc": 0.8209186000429111,
+              "within_beach_auroc": 0.8251337798278064,
               "n_beaches": 33.0,
-              "n_rows": 2505.0
+              "n_rows": 2495.0
             },
             "lag_4_7d": {
-              "within_beach_auroc": 0.5758531764696244,
-              "n_beaches": 173.0,
-              "n_rows": 3212.0
+              "within_beach_auroc": 0.5918413002220511,
+              "n_beaches": 181.0,
+              "n_rows": 3391.0
             },
             "lag_8_14d": {
               "within_beach_auroc": null,
@@ -505,123 +505,123 @@
         },
         "spatial_beach_by_model": {
           "persistence": {
-            "within_beach_auroc": 0.6944393855442204,
+            "within_beach_auroc": 0.6939508045625908,
             "n_beaches": 15.0,
-            "n_rows": 12185.0
+            "n_rows": 12183.0
           },
           "xgb_undersample_ensemble": {
-            "within_beach_auroc": 0.857324547827065,
+            "within_beach_auroc": 0.858272480302898,
             "n_beaches": 15.0,
-            "n_rows": 12185.0
+            "n_rows": 12183.0
           },
           "hist_gbm": {
-            "within_beach_auroc": 0.8459970168166339,
+            "within_beach_auroc": 0.8484489498887673,
             "n_beaches": 15.0,
-            "n_rows": 12185.0
+            "n_rows": 12183.0
           },
           "hist_gbm_positive_persistence_guard": {
-            "within_beach_auroc": 0.7530218509713853,
+            "within_beach_auroc": 0.7556946852745533,
             "n_beaches": 15.0,
-            "n_rows": 12185.0
+            "n_rows": 12183.0
           },
           "hist_gbm_persistence_blend": {
-            "within_beach_auroc": 0.8434023835950012,
+            "within_beach_auroc": 0.8449761380415306,
             "n_beaches": 15.0,
-            "n_rows": 12185.0
+            "n_rows": 12183.0
           },
           "xgb_undersample_offset": {
-            "within_beach_auroc": 0.8567522809916996,
+            "within_beach_auroc": 0.8580059369430806,
             "n_beaches": 15.0,
-            "n_rows": 12185.0
+            "n_rows": 12183.0
           }
         },
         "spatial_beach": {
-          "within_beach_auroc": 0.857324547827065,
+          "within_beach_auroc": 0.858272480302898,
           "n_beaches": 15.0,
-          "n_rows": 12185.0
+          "n_rows": 12183.0
         },
         "spatial_beach_stale_by_model": {
           "xgb_undersample_ensemble": {
-            "within_beach_auroc": 0.7129666121902022,
+            "within_beach_auroc": 0.7172026020491521,
             "n_beaches": 15.0,
-            "n_rows": 12185.0
+            "n_rows": 12183.0
           },
           "hist_gbm": {
-            "within_beach_auroc": 0.6766994617226376,
+            "within_beach_auroc": 0.6897829402834602,
             "n_beaches": 15.0,
-            "n_rows": 12185.0
+            "n_rows": 12183.0
           },
           "xgb_undersample_offset": {
-            "within_beach_auroc": 0.8306186195050683,
+            "within_beach_auroc": 0.8324753797710599,
             "n_beaches": 15.0,
-            "n_rows": 12185.0
+            "n_rows": 12183.0
           }
         },
         "spatial_beach_stale": {
-          "within_beach_auroc": 0.7129666121902022,
+          "within_beach_auroc": 0.7172026020491521,
           "n_beaches": 15.0,
-          "n_rows": 12185.0
+          "n_rows": 12183.0
         },
         "temporal_ca_by_model": {
-          "actual_exceedance_rate": 0.13631723821163177,
+          "actual_exceedance_rate": 0.137055441737175,
           "xgb_undersample_ensemble": {
             "fresh": {
-              "within_beach_auroc": 0.6609133862266611,
-              "aucpr": 0.717445732415362,
-              "brier": 0.06622214542764956,
-              "mean_pred": 0.13560149298121574,
-              "n_beaches": 240.0,
-              "n_rows": 7604.0
+              "within_beach_auroc": 0.6698162348835011,
+              "aucpr": 0.7155663103392469,
+              "brier": 0.06682775143267508,
+              "mean_pred": 0.13769517025394115,
+              "n_beaches": 244.0,
+              "n_rows": 7770.0
             },
             "stale": {
-              "within_beach_auroc": 0.6301699659714142,
-              "aucpr": 0.4690114055783796,
-              "brier": 0.11541208079465459,
-              "mean_pred": 0.028069424726744056,
-              "n_beaches": 240.0,
-              "n_rows": 7604.0
+              "within_beach_auroc": 0.6353598956167471,
+              "aucpr": 0.4738088982064087,
+              "brier": 0.11530970629963626,
+              "mean_pred": 0.029254875068722208,
+              "n_beaches": 244.0,
+              "n_rows": 7770.0
             }
           },
           "xgb_undersample_offset": {
             "fresh": {
-              "within_beach_auroc": 0.669558845257548,
-              "aucpr": 0.7097462886892475,
-              "brier": 0.06739109885623175,
-              "mean_pred": 0.13380635480498498,
-              "n_beaches": 240.0,
-              "n_rows": 7604.0
+              "within_beach_auroc": 0.6856119893752676,
+              "aucpr": 0.706815736042687,
+              "brier": 0.06825171160941527,
+              "mean_pred": 0.13486443600372794,
+              "n_beaches": 244.0,
+              "n_rows": 7770.0
             },
             "stale": {
-              "within_beach_auroc": 0.6505976489041085,
-              "aucpr": 0.6894243143436464,
-              "brier": 0.06922400043012193,
-              "mean_pred": 0.13454991780952397,
-              "n_beaches": 240.0,
-              "n_rows": 7604.0
+              "within_beach_auroc": 0.6661106003520502,
+              "aucpr": 0.6862153342677483,
+              "brier": 0.07019112169204074,
+              "mean_pred": 0.13574107227715618,
+              "n_beaches": 244.0,
+              "n_rows": 7770.0
             }
           }
         },
         "serving_router": {
-          "fresh_beaches": 46,
-          "blended_beaches": 9,
-          "stale_beaches": 373,
+          "fresh_beaches": 150,
+          "blended_beaches": 1,
+          "stale_beaches": 277,
           "fresh_cutoff_days": 3,
           "blend_end_days": 5,
-          "handoff_mean_abs_delta": 0.15125594683928525,
-          "handoff_p90_abs_delta": 0.35596367079479896
+          "handoff_mean_abs_delta": 0.14697178770151914,
+          "handoff_p90_abs_delta": 0.3142825147018917
         }
       }
     }
   },
   "scraper_gate": {
-    "generated_at": "2026-12-03T17:15:56.829652+00:00",
+    "generated_at": "2026-12-03T17:42:36.183797+00:00",
     "passed": true,
     "hard_failed": false,
-    "total_scraped": 190,
+    "total_scraped": 191,
     "unresolved_total": 8,
     "unresolved_unexpected": 3,
     "unresolved_expected": 5,
-    "unresolved_ratio": 0.0158,
+    "unresolved_ratio": 0.0157,
     "absolute_floor": 5,
     "hard_floor": 15,
     "ratio_threshold": 0.1,
@@ -664,6 +664,211 @@
     ],
     "county_regressions": []
   },
+  "served_metrics": {
+    "definition": "Served p_exceed from forecast_history.parquet (final issue per beach-day) scored against observations.parquet worst-sample-per-day; same_day = outcome on the forecast day, forward = first outcome in D+1..D+3 (provably unseen by the forecast).",
+    "history_rows": 147013,
+    "final_forecast_rows": 89152,
+    "history_span_days": 225,
+    "verifiable_fraction": 0.5034,
+    "window_90d": {
+      "same_day": {
+        "n_pairs": 6021,
+        "n_positive": 970,
+        "base_rate": 0.1611,
+        "brier": 0.096,
+        "brier_flat_base_rate": 0.1351,
+        "aucpr": 0.5961,
+        "auroc": 0.8451,
+        "sensitivity_at_spec_0_87": 0.5825,
+        "within_beach_auroc": 0.6546,
+        "band_operating": {
+          "n_pairs": 6021,
+          "exceedances": 970,
+          "sensitivity": 0.7608,
+          "specificity": 0.7789,
+          "exceedances_shown_low": 232,
+          "false_alarms": 1117
+        }
+      },
+      "forward_1_3d": {
+        "n_pairs": 15209,
+        "n_positive": 1926,
+        "base_rate": 0.1266,
+        "brier": 0.0926,
+        "brier_flat_base_rate": 0.1106,
+        "aucpr": 0.4551,
+        "auroc": 0.7994,
+        "sensitivity_at_spec_0_87": 0.4668,
+        "within_beach_auroc": 0.5815
+      },
+      "calibration_bins": [
+        {
+          "p_range": [
+            0.0,
+            0.05
+          ],
+          "n": 9021,
+          "predicted_mean": 0.0254,
+          "actual_rate": 0.031
+        },
+        {
+          "p_range": [
+            0.05,
+            0.1
+          ],
+          "n": 3545,
+          "predicted_mean": 0.069,
+          "actual_rate": 0.0824
+        },
+        {
+          "p_range": [
+            0.1,
+            0.2
+          ],
+          "n": 2201,
+          "predicted_mean": 0.1414,
+          "actual_rate": 0.1168
+        },
+        {
+          "p_range": [
+            0.2,
+            0.3
+          ],
+          "n": 1164,
+          "predicted_mean": 0.241,
+          "actual_rate": 0.1856
+        },
+        {
+          "p_range": [
+            0.3,
+            0.7
+          ],
+          "n": 2975,
+          "predicted_mean": 0.383,
+          "actual_rate": 0.2659
+        },
+        {
+          "p_range": [
+            0.7,
+            1.0
+          ],
+          "n": 717,
+          "predicted_mean": 0.882,
+          "actual_rate": 0.7015
+        }
+      ]
+    },
+    "window_30d": {
+      "same_day": {
+        "n_pairs": 1639,
+        "n_positive": 347,
+        "base_rate": 0.2117,
+        "brier": 0.1392,
+        "brier_flat_base_rate": 0.1669,
+        "aucpr": 0.517,
+        "auroc": 0.8029,
+        "sensitivity_at_spec_0_87": 0.5476,
+        "within_beach_auroc": 0.6139,
+        "band_operating": {
+          "n_pairs": 1639,
+          "exceedances": 347,
+          "sensitivity": 0.7637,
+          "specificity": 0.6981,
+          "exceedances_shown_low": 82,
+          "false_alarms": 390
+        }
+      },
+      "forward_1_3d": {
+        "n_pairs": 3710,
+        "n_positive": 687,
+        "base_rate": 0.1852,
+        "brier": 0.142,
+        "brier_flat_base_rate": 0.1509,
+        "aucpr": 0.3929,
+        "auroc": 0.7491,
+        "sensitivity_at_spec_0_87": 0.444,
+        "within_beach_auroc": 0.5016
+      },
+      "calibration_bins": [
+        {
+          "p_range": [
+            0.0,
+            0.05
+          ],
+          "n": 1740,
+          "predicted_mean": 0.0239,
+          "actual_rate": 0.0489
+        },
+        {
+          "p_range": [
+            0.05,
+            0.1
+          ],
+          "n": 774,
+          "predicted_mean": 0.0717,
+          "actual_rate": 0.124
+        },
+        {
+          "p_range": [
+            0.1,
+            0.2
+          ],
+          "n": 621,
+          "predicted_mean": 0.1447,
+          "actual_rate": 0.1208
+        },
+        {
+          "p_range": [
+            0.2,
+            0.3
+          ],
+          "n": 363,
+          "predicted_mean": 0.2345,
+          "actual_rate": 0.2121
+        },
+        {
+          "p_range": [
+            0.3,
+            0.7
+          ],
+          "n": 1087,
+          "predicted_mean": 0.3943,
+          "actual_rate": 0.3211
+        },
+        {
+          "p_range": [
+            0.7,
+            1.0
+          ],
+          "n": 274,
+          "predicted_mean": 0.858,
+          "actual_rate": 0.5511
+        }
+      ]
+    },
+    "generated_at": "2026-12-03T18:19:26.785451+00:00"
+  },
+  "serving_calibration": {
+    "active": true,
+    "fitted_at": "2026-12-03T18:19:21.349523+00:00",
+    "window_days": 120,
+    "n_pairs": 28495,
+    "n_positive": 2899,
+    "n_pin_era_excluded": 19,
+    "y_max": 1.0,
+    "top_step_capped_from": null,
+    "min_top_step_support": 10,
+    "ceiling_warning": null,
+    "brier_before": 0.0702,
+    "brier_after": 0.0694,
+    "brier_flat_base_rate": 0.0914
+  },
+  "release_gate": {
+    "enforced": true,
+    "public_release_eligible": true,
+    "forecast_published": true,
+    "blockers": []
+  },
   "serving_method": {
     "name": "logit-lookup-offset-v2",
     "method_requested": "logit",
@@ -676,10 +881,10 @@
     "window_days": 365,
     "prior_strength": 5,
     "forecast_date": "2026-12-03",
-    "rows": 427,
-    "posted": 75,
+    "rows": 428,
+    "posted": 78,
     "persistence_floored": 2,
-    "applied_at": "2026-12-03T17:26:05.012800+00:00",
+    "applied_at": "2026-12-03T18:20:13.944504+00:00",
     "logit": {
       "features": [
         "R",
@@ -690,19 +895,19 @@
         "R_ddpcr"
       ],
       "coefficients": {
-        "intercept": -0.21436280278544198,
-        "R": 0.3418035114827213,
-        "RF": 0.4868231605951683,
-        "W": 0.7150873362504643,
-        "S": 0.3337400118784616,
-        "ddpcr": 0.06609833264100315,
-        "R_ddpcr": 0.6512894762890088
+        "intercept": -0.21534859758906463,
+        "R": 0.3400151615433998,
+        "RF": 0.48644962536281255,
+        "W": 0.7145462853161292,
+        "S": 0.33383565177712854,
+        "ddpcr": 0.0672029272884575,
+        "R_ddpcr": 0.653311165703591
       },
-      "train_rows": 114391,
+      "train_rows": 114472,
       "rain_coverage": 1.0,
-      "mean_p_exceed_raw": 0.41098212657641925,
-      "mean_p_exceed_lookup": 0.12294895639956094,
-      "band_changes_vs_lookup": 285
+      "mean_p_exceed_raw": 0.4009109775399575,
+      "mean_p_exceed_lookup": 0.12180174985887458,
+      "band_changes_vs_lookup": 274
     },
     "live": {
       "versions": [
@@ -712,204 +917,204 @@
       "served_days": 67,
       "first_served": "2026-09-28",
       "forward_1_3d": {
-        "n_pairs": 10420,
-        "n_positive": 1484,
-        "base_rate": 0.1424,
-        "brier": 0.1004,
-        "brier_flat_base_rate": 0.1221,
-        "aucpr": 0.4909,
-        "auroc": 0.805,
-        "sensitivity_at_spec_0_87": 0.5094,
+        "n_pairs": 10600,
+        "n_positive": 1485,
+        "base_rate": 0.1401,
+        "brier": 0.0993,
+        "brier_flat_base_rate": 0.1205,
+        "aucpr": 0.4883,
+        "auroc": 0.8063,
+        "sensitivity_at_spec_0_87": 0.5091,
         "within_beach_auroc": 0.603,
         "reportable": true,
         "head_to_head": {
           "served": {
-            "n_pairs": 6020,
+            "n_pairs": 6101,
             "n_positive": 910,
-            "base_rate": 0.1512,
-            "brier": 0.1071,
-            "brier_flat_base_rate": 0.1283,
-            "aucpr": 0.4919,
-            "auroc": 0.8081,
-            "sensitivity_at_spec_0_87": 0.5297,
+            "base_rate": 0.1492,
+            "brier": 0.1063,
+            "brier_flat_base_rate": 0.1269,
+            "aucpr": 0.4889,
+            "auroc": 0.8084,
+            "sensitivity_at_spec_0_87": 0.5286,
             "within_beach_auroc": 0.6141
           },
-          "n_pairs": 6020,
+          "n_pairs": 6101,
           "reportable": true,
           "p_exceed_lookup": {
-            "n_pairs": 6020,
+            "n_pairs": 6101,
             "n_positive": 910,
-            "base_rate": 0.1512,
-            "brier": 0.1052,
-            "brier_flat_base_rate": 0.1283,
-            "aucpr": 0.4657,
-            "auroc": 0.8065,
-            "sensitivity_at_spec_0_87": 0.5429,
-            "within_beach_auroc": 0.3678,
+            "base_rate": 0.1492,
+            "brier": 0.1042,
+            "brier_flat_base_rate": 0.1269,
+            "aucpr": 0.4623,
+            "auroc": 0.8064,
+            "sensitivity_at_spec_0_87": 0.5396,
+            "within_beach_auroc": 0.3684,
             "ci": {
               "within_beach_auroc": [
-                -0.3014,
-                -0.1956
+                -0.3052,
+                -0.1923
               ],
               "auroc": [
-                -0.014,
-                0.0099
+                -0.0165,
+                0.0109
               ],
               "brier": [
-                -0.0061,
-                0.0019
+                -0.0058,
+                0.002
               ]
             }
           },
           "p_exceed_ml": {
-            "n_pairs": 6020,
+            "n_pairs": 6101,
             "n_positive": 910,
-            "base_rate": 0.1512,
-            "brier": 0.1031,
-            "brier_flat_base_rate": 0.1283,
-            "aucpr": 0.4776,
+            "base_rate": 0.1492,
+            "brier": 0.1023,
+            "brier_flat_base_rate": 0.1269,
+            "aucpr": 0.4741,
             "auroc": 0.8001,
-            "sensitivity_at_spec_0_87": 0.4275,
-            "within_beach_auroc": 0.6311,
+            "sensitivity_at_spec_0_87": 0.4253,
+            "within_beach_auroc": 0.632,
             "ci": {
               "within_beach_auroc": [
-                -0.0078,
-                0.0398
+                -0.0051,
+                0.0424
               ],
               "auroc": [
-                -0.0185,
-                0.0017
+                -0.0201,
+                0.0019
               ],
               "brier": [
-                -0.0073,
-                -0.0006
+                -0.0071,
+                -0.0
               ]
             }
           },
           "p_exceed_persistence": {
-            "n_pairs": 6020,
+            "n_pairs": 6101,
             "n_positive": 910,
-            "base_rate": 0.1512,
-            "brier": 0.1425,
-            "brier_flat_base_rate": 0.1283,
-            "aucpr": 0.3071,
-            "auroc": 0.5888,
-            "sensitivity_at_spec_0_87": 0.4099,
-            "within_beach_auroc": 0.4312,
+            "base_rate": 0.1492,
+            "brier": 0.1418,
+            "brier_flat_base_rate": 0.1269,
+            "aucpr": 0.3057,
+            "auroc": 0.5936,
+            "sensitivity_at_spec_0_87": 0.411,
+            "within_beach_auroc": 0.4337,
             "ci": {
               "within_beach_auroc": [
-                -0.2328,
-                -0.1376
+                -0.2246,
+                -0.1324
               ],
               "auroc": [
-                -0.2577,
-                -0.1873
+                -0.2584,
+                -0.1791
               ],
               "brier": [
-                0.0282,
-                0.0424
+                0.0286,
+                0.0425
               ]
             }
           }
         }
       },
       "same_day": {
-        "n_pairs": 4465,
-        "n_positive": 765,
-        "base_rate": 0.1713,
-        "brier": 0.1015,
-        "brier_flat_base_rate": 0.142,
-        "aucpr": 0.6075,
-        "auroc": 0.8359,
-        "sensitivity_at_spec_0_87": 0.5778,
-        "within_beach_auroc": 0.6869,
+        "n_pairs": 4533,
+        "n_positive": 768,
+        "base_rate": 0.1694,
+        "brier": 0.1007,
+        "brier_flat_base_rate": 0.1407,
+        "aucpr": 0.6059,
+        "auroc": 0.8368,
+        "sensitivity_at_spec_0_87": 0.5794,
+        "within_beach_auroc": 0.686,
         "reportable": true,
         "head_to_head": {
           "served": {
-            "n_pairs": 3258,
-            "n_positive": 605,
-            "base_rate": 0.1857,
-            "brier": 0.1111,
-            "brier_flat_base_rate": 0.1512,
-            "aucpr": 0.6029,
-            "auroc": 0.8233,
-            "sensitivity_at_spec_0_87": 0.5554,
-            "within_beach_auroc": 0.7075
+            "n_pairs": 3325,
+            "n_positive": 608,
+            "base_rate": 0.1829,
+            "brier": 0.1099,
+            "brier_flat_base_rate": 0.1494,
+            "aucpr": 0.6008,
+            "auroc": 0.8248,
+            "sensitivity_at_spec_0_87": 0.5576,
+            "within_beach_auroc": 0.7061
           },
-          "n_pairs": 3258,
+          "n_pairs": 3325,
           "reportable": true,
           "p_exceed_lookup": {
-            "n_pairs": 3258,
-            "n_positive": 605,
-            "base_rate": 0.1857,
-            "brier": 0.1207,
-            "brier_flat_base_rate": 0.1512,
-            "aucpr": 0.5276,
-            "auroc": 0.7913,
-            "sensitivity_at_spec_0_87": 0.524,
-            "within_beach_auroc": 0.3805,
+            "n_pairs": 3325,
+            "n_positive": 608,
+            "base_rate": 0.1829,
+            "brier": 0.1191,
+            "brier_flat_base_rate": 0.1494,
+            "aucpr": 0.5253,
+            "auroc": 0.7932,
+            "sensitivity_at_spec_0_87": 0.523,
+            "within_beach_auroc": 0.3817,
             "ci": {
               "within_beach_auroc": [
-                -0.3825,
-                -0.2708
+                -0.3907,
+                -0.2726
               ],
               "auroc": [
-                -0.0504,
-                -0.0197
+                -0.0476,
+                -0.0202
               ],
               "brier": [
-                0.0051,
-                0.015
+                0.0052,
+                0.0136
               ]
             }
           },
           "p_exceed_ml": {
-            "n_pairs": 3258,
-            "n_positive": 605,
-            "base_rate": 0.1857,
-            "brier": 0.1071,
-            "brier_flat_base_rate": 0.1512,
-            "aucpr": 0.6053,
+            "n_pairs": 3325,
+            "n_positive": 608,
+            "base_rate": 0.1829,
+            "brier": 0.1061,
+            "brier_flat_base_rate": 0.1494,
+            "aucpr": 0.6018,
             "auroc": 0.8257,
-            "sensitivity_at_spec_0_87": 0.4992,
-            "within_beach_auroc": 0.7241,
+            "sensitivity_at_spec_0_87": 0.5016,
+            "within_beach_auroc": 0.7217,
             "ci": {
               "within_beach_auroc": [
-                -0.0096,
-                0.0446
+                -0.0101,
+                0.0418
               ],
               "auroc": [
-                -0.0117,
-                0.0137
+                -0.0122,
+                0.0111
               ],
               "brier": [
-                -0.0086,
-                -0.0003
+                -0.008,
+                0.0004
               ]
             }
           },
           "p_exceed_persistence": {
-            "n_pairs": 3258,
-            "n_positive": 605,
-            "base_rate": 0.1857,
-            "brier": 0.167,
-            "brier_flat_base_rate": 0.1512,
-            "aucpr": 0.3486,
-            "auroc": 0.6095,
-            "sensitivity_at_spec_0_87": 0.4347,
-            "within_beach_auroc": 0.4379,
+            "n_pairs": 3325,
+            "n_positive": 608,
+            "base_rate": 0.1829,
+            "brier": 0.1652,
+            "brier_flat_base_rate": 0.1494,
+            "aucpr": 0.3474,
+            "auroc": 0.6141,
+            "sensitivity_at_spec_0_87": 0.4342,
+            "within_beach_auroc": 0.4402,
             "ci": {
               "within_beach_auroc": [
-                -0.328,
-                -0.2106
+                -0.3192,
+                -0.216
               ],
               "auroc": [
-                -0.2605,
-                -0.1805
+                -0.2531,
+                -0.1769
               ],
               "brier": [
-                0.0461,
-                0.0661
+                0.0459,
+                0.0642
               ]
             }
           }
@@ -965,222 +1170,11 @@
       }
     }
   },
-  "serving_calibration": {
-    "active": true,
-    "fitted_at": "2026-12-02T15:27:41.812321+00:00",
-    "window_days": 120,
-    "n_pairs": 28332,
-    "n_positive": 2796,
-    "n_pin_era_excluded": 42,
-    "y_max": 1.0,
-    "top_step_capped_from": null,
-    "min_top_step_support": 10,
-    "ceiling_warning": null,
-    "brier_before": 0.0682,
-    "brier_after": 0.0674,
-    "brier_flat_base_rate": 0.0889
-  },
-  "served_metrics": {
-    "definition": "Served p_exceed from forecast_history.parquet (final issue per beach-day) scored against observations.parquet worst-sample-per-day; same_day = outcome on the forecast day, forward = first outcome in D+1..D+3 (provably unseen by the forecast).",
-    "history_rows": 146585,
-    "final_forecast_rows": 89151,
-    "history_span_days": 225,
-    "verifiable_fraction": 0.5018,
-    "window_90d": {
-      "same_day": {
-        "n_pairs": 5953,
-        "n_positive": 967,
-        "base_rate": 0.1624,
-        "brier": 0.0965,
-        "brier_flat_base_rate": 0.1361,
-        "aucpr": 0.5973,
-        "auroc": 0.8444,
-        "sensitivity_at_spec_0_87": 0.5812,
-        "within_beach_auroc": 0.655,
-        "band_operating": {
-          "n_pairs": 5953,
-          "exceedances": 967,
-          "sensitivity": 0.7601,
-          "specificity": 0.7784,
-          "exceedances_shown_low": 232,
-          "false_alarms": 1105
-        }
-      },
-      "forward_1_3d": {
-        "n_pairs": 15029,
-        "n_positive": 1925,
-        "base_rate": 0.1281,
-        "brier": 0.0933,
-        "brier_flat_base_rate": 0.1117,
-        "aucpr": 0.4571,
-        "auroc": 0.7985,
-        "sensitivity_at_spec_0_87": 0.467,
-        "within_beach_auroc": 0.5813
-      },
-      "calibration_bins": [
-        {
-          "p_range": [
-            0.0,
-            0.05
-          ],
-          "n": 8865,
-          "predicted_mean": 0.0256,
-          "actual_rate": 0.0316
-        },
-        {
-          "p_range": [
-            0.05,
-            0.1
-          ],
-          "n": 3514,
-          "predicted_mean": 0.069,
-          "actual_rate": 0.0831
-        },
-        {
-          "p_range": [
-            0.1,
-            0.2
-          ],
-          "n": 2187,
-          "predicted_mean": 0.1414,
-          "actual_rate": 0.1175
-        },
-        {
-          "p_range": [
-            0.2,
-            0.3
-          ],
-          "n": 1157,
-          "predicted_mean": 0.2411,
-          "actual_rate": 0.1867
-        },
-        {
-          "p_range": [
-            0.3,
-            0.7
-          ],
-          "n": 2956,
-          "predicted_mean": 0.3829,
-          "actual_rate": 0.2679
-        },
-        {
-          "p_range": [
-            0.7,
-            1.0
-          ],
-          "n": 716,
-          "predicted_mean": 0.8822,
-          "actual_rate": 0.7053
-        }
-      ]
-    },
-    "window_30d": {
-      "same_day": {
-        "n_pairs": 1571,
-        "n_positive": 344,
-        "base_rate": 0.219,
-        "brier": 0.1431,
-        "brier_flat_base_rate": 0.171,
-        "aucpr": 0.5209,
-        "auroc": 0.7984,
-        "sensitivity_at_spec_0_87": 0.5436,
-        "within_beach_auroc": 0.6176,
-        "band_operating": {
-          "n_pairs": 1571,
-          "exceedances": 344,
-          "sensitivity": 0.7616,
-          "specificity": 0.6919,
-          "exceedances_shown_low": 82,
-          "false_alarms": 378
-        }
-      },
-      "forward_1_3d": {
-        "n_pairs": 3530,
-        "n_positive": 686,
-        "base_rate": 0.1943,
-        "brier": 0.1476,
-        "brier_flat_base_rate": 0.1566,
-        "aucpr": 0.3989,
-        "auroc": 0.7418,
-        "sensitivity_at_spec_0_87": 0.4431,
-        "within_beach_auroc": 0.4993
-      },
-      "calibration_bins": [
-        {
-          "p_range": [
-            0.0,
-            0.05
-          ],
-          "n": 1584,
-          "predicted_mean": 0.0245,
-          "actual_rate": 0.0537
-        },
-        {
-          "p_range": [
-            0.05,
-            0.1
-          ],
-          "n": 743,
-          "predicted_mean": 0.0717,
-          "actual_rate": 0.1292
-        },
-        {
-          "p_range": [
-            0.1,
-            0.2
-          ],
-          "n": 607,
-          "predicted_mean": 0.1448,
-          "actual_rate": 0.1236
-        },
-        {
-          "p_range": [
-            0.2,
-            0.3
-          ],
-          "n": 356,
-          "predicted_mean": 0.2347,
-          "actual_rate": 0.2163
-        },
-        {
-          "p_range": [
-            0.3,
-            0.7
-          ],
-          "n": 1068,
-          "predicted_mean": 0.3942,
-          "actual_rate": 0.3277
-        },
-        {
-          "p_range": [
-            0.7,
-            1.0
-          ],
-          "n": 273,
-          "predicted_mean": 0.8586,
-          "actual_rate": 0.5604
-        }
-      ]
-    },
-    "generated_at": "2026-12-03T17:25:53.987855+00:00"
-  },
-  "release_gate": {
-    "enforced": false,
-    "public_release_eligible": true,
-    "forecast_published": true,
-    "blockers": [],
-    "note": "ML training skipped this run; the served estimate does not depend on the ML release gate."
-  },
-  "ml_training": {
-    "ran": false,
-    "skipped_at": "2026-12-03T17:25:53+00:00",
-    "registry_carried_from": "2026-12-02T15:27:50.818484+00:00"
-  },
   "forecast_audit": {
-    "generated_at": "2026-12-03T17:26:25.855882+00:00",
+    "generated_at": "2026-12-03T18:20:42.235054+00:00",
     "agreement_rate": 1.0,
     "acute_agreement_rate": 1.0,
-    "acute_advised_beaches": 72,
+    "acute_advised_beaches": 75,
     "chronic_agreement_rate": null,
     "stale_agreement_rate": null,
     "false_negatives": 0,
@@ -1191,8 +1185,8 @@
       "stale": 0,
       "unknown_duration": 0
     },
-    "false_positives": 243,
-    "active_advisories": 75,
+    "false_positives": 228,
+    "active_advisories": 78,
     "risk_threshold": 0.2
   },
   "lab_freshness": {
@@ -1256,11 +1250,11 @@
       {
         "county": "Orange",
         "eligible": true,
-        "newest": "2026-11-25",
-        "age_days": 8,
+        "newest": "2026-11-30",
+        "age_days": 3,
         "cadence_days": 1.0,
         "stale": false,
-        "reason": "fresh: age 8d <= max(14, 3 * 1.0d) = 14d"
+        "reason": "fresh: age 3d <= max(14, 3 * 1.0d) = 14d"
       },
       {
         "county": "San Diego",
@@ -1274,11 +1268,11 @@
       {
         "county": "San Francisco",
         "eligible": true,
-        "newest": "2026-11-30",
-        "age_days": 3,
+        "newest": "2026-12-01",
+        "age_days": 2,
         "cadence_days": 1.0,
         "stale": false,
-        "reason": "fresh: age 3d <= max(14, 3 * 1.0d) = 14d"
+        "reason": "fresh: age 2d <= max(14, 3 * 1.0d) = 14d"
       },
       {
         "county": "San Luis Obispo",
