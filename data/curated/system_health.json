@@ -1,9 +1,9 @@
 {
-  "pipeline_freshness": "2026-12-13T17:13:25+00:00",
+  "pipeline_freshness": "2026-12-14T17:15:45+00:00",
   "source_freshness": {
-    "beaches": "2026-12-13T17:13:25+00:00",
-    "observations": "2026-12-13T17:13:25+00:00",
-    "advisories": "2026-12-13T17:13:25+00:00"
+    "beaches": "2026-12-14T17:15:45+00:00",
+    "observations": "2026-12-14T17:15:45+00:00",
+    "advisories": "2026-12-14T17:15:45+00:00"
   },
   "model_registry": {
     "production_model": "xgb-undersample-ensemble-curated-v0",
@@ -614,19 +614,27 @@
     }
   },
   "scraper_gate": {
-    "generated_at": "2026-12-13T17:14:07.950561+00:00",
+    "generated_at": "2026-12-14T17:16:32.192310+00:00",
     "passed": true,
     "hard_failed": false,
-    "total_scraped": 125,
-    "unresolved_total": 5,
-    "unresolved_unexpected": 1,
+    "total_scraped": 128,
+    "unresolved_total": 7,
+    "unresolved_unexpected": 3,
     "unresolved_expected": 4,
-    "unresolved_ratio": 0.008,
+    "unresolved_ratio": 0.0234,
     "absolute_floor": 5,
     "hard_floor": 15,
     "ratio_threshold": 0.1,
     "blockers": [],
     "unexpected_names": [
+      {
+        "county": "Orange",
+        "name": "Seal Beach - 150 feet upcoast and 150 feet downcoast of 14 th Street"
+      },
+      {
+        "county": "Orange",
+        "name": "Dana Point - From Puerto Place to 300 feet downcoast of Puerto Place at Doheny State Beach"
+      },
       {
         "county": "San Mateo",
         "name": "OYSTER POINT"
@@ -663,11 +671,11 @@
     },
     "window_days": 365,
     "prior_strength": 5,
-    "forecast_date": "2026-12-13",
+    "forecast_date": "2026-12-14",
     "rows": 417,
-    "posted": 47,
-    "persistence_floored": 31,
-    "applied_at": "2026-12-13T17:21:00.692754+00:00",
+    "posted": 46,
+    "persistence_floored": 35,
+    "applied_at": "2026-12-14T17:24:32.361018+00:00",
     "logit": {
       "features": [
         "R",
@@ -678,226 +686,226 @@
         "R_ddpcr"
       ],
       "coefficients": {
-        "intercept": -0.211301236936371,
-        "R": 0.3349461590689542,
-        "RF": 0.5114704500706826,
-        "W": 0.7118695731245386,
-        "S": 0.3344779374599108,
-        "ddpcr": 0.05715936202831852,
-        "R_ddpcr": 0.6354831961436739
+        "intercept": -0.21243657378125333,
+        "R": 0.33403141404163245,
+        "RF": 0.5129908791469209,
+        "W": 0.7143583814548194,
+        "S": 0.3338014900264739,
+        "ddpcr": 0.05723303750611993,
+        "R_ddpcr": 0.635238272061594
       },
-      "train_rows": 114297,
+      "train_rows": 114313,
       "rain_coverage": 1.0,
-      "mean_p_exceed_raw": 0.12426010779604073,
-      "mean_p_exceed_lookup": 0.1262248776054123,
-      "band_changes_vs_lookup": 22
+      "mean_p_exceed_raw": 0.12176440411140335,
+      "mean_p_exceed_lookup": 0.127458221018254,
+      "band_changes_vs_lookup": 19
     },
     "live": {
       "versions": [
         "logit-lookup-offset-v1",
         "logit-lookup-offset-v2"
       ],
-      "served_days": 76,
+      "served_days": 77,
       "first_served": "2026-09-28",
       "forward_1_3d": {
-        "n_pairs": 11518,
-        "n_positive": 1811,
-        "base_rate": 0.1572,
-        "brier": 0.1089,
-        "brier_flat_base_rate": 0.1325,
-        "aucpr": 0.5022,
-        "auroc": 0.7949,
+        "n_pairs": 11708,
+        "n_positive": 1846,
+        "base_rate": 0.1577,
+        "brier": 0.1095,
+        "brier_flat_base_rate": 0.1328,
+        "aucpr": 0.4996,
+        "auroc": 0.7933,
         "sensitivity_at_spec_0_87": 0.513,
-        "within_beach_auroc": 0.6088,
+        "within_beach_auroc": 0.6077,
         "reportable": true,
         "head_to_head": {
           "served": {
-            "n_pairs": 6764,
-            "n_positive": 1151,
-            "base_rate": 0.1702,
-            "brier": 0.1166,
-            "brier_flat_base_rate": 0.1412,
-            "aucpr": 0.5128,
-            "auroc": 0.7998,
-            "sensitivity_at_spec_0_87": 0.5421,
-            "within_beach_auroc": 0.6357
+            "n_pairs": 6859,
+            "n_positive": 1171,
+            "base_rate": 0.1707,
+            "brier": 0.1173,
+            "brier_flat_base_rate": 0.1416,
+            "aucpr": 0.5102,
+            "auroc": 0.7978,
+            "sensitivity_at_spec_0_87": 0.5406,
+            "within_beach_auroc": 0.6343
           },
-          "n_pairs": 6764,
+          "n_pairs": 6859,
           "reportable": true,
           "p_exceed_lookup": {
-            "n_pairs": 6764,
-            "n_positive": 1151,
-            "base_rate": 0.1702,
-            "brier": 0.1171,
-            "brier_flat_base_rate": 0.1412,
-            "aucpr": 0.4729,
-            "auroc": 0.7877,
-            "sensitivity_at_spec_0_87": 0.5126,
-            "within_beach_auroc": 0.3502,
+            "n_pairs": 6859,
+            "n_positive": 1171,
+            "base_rate": 0.1707,
+            "brier": 0.1177,
+            "brier_flat_base_rate": 0.1416,
+            "aucpr": 0.4714,
+            "auroc": 0.786,
+            "sensitivity_at_spec_0_87": 0.5115,
+            "within_beach_auroc": 0.3494,
             "ci": {
               "within_beach_auroc": [
-                -0.3489,
-                -0.2247
+                -0.3459,
+                -0.2262
               ],
               "auroc": [
-                -0.0243,
-                0.0005
+                -0.0235,
+                0.0007
               ],
               "brier": [
-                -0.0036,
-                0.0044
+                -0.0039,
+                0.0043
               ]
             }
           },
           "p_exceed_ml": {
-            "n_pairs": 6764,
-            "n_positive": 1151,
-            "base_rate": 0.1702,
-            "brier": 0.111,
-            "brier_flat_base_rate": 0.1412,
-            "aucpr": 0.509,
-            "auroc": 0.7998,
-            "sensitivity_at_spec_0_87": 0.4492,
-            "within_beach_auroc": 0.6574,
+            "n_pairs": 6859,
+            "n_positive": 1171,
+            "base_rate": 0.1707,
+            "brier": 0.1116,
+            "brier_flat_base_rate": 0.1416,
+            "aucpr": 0.5073,
+            "auroc": 0.7979,
+            "sensitivity_at_spec_0_87": 0.4483,
+            "within_beach_auroc": 0.6564,
             "ci": {
               "within_beach_auroc": [
-                0.001,
-                0.0442
+                0.0022,
+                0.0441
               ],
               "auroc": [
-                -0.0117,
-                0.01
+                -0.0113,
+                0.0107
               ],
               "brier": [
-                -0.0088,
+                -0.0087,
                 -0.0019
               ]
             }
           },
           "p_exceed_persistence": {
-            "n_pairs": 6764,
-            "n_positive": 1151,
-            "base_rate": 0.1702,
-            "brier": 0.1619,
-            "brier_flat_base_rate": 0.1412,
-            "aucpr": 0.3007,
-            "auroc": 0.5566,
-            "sensitivity_at_spec_0_87": 0.397,
-            "within_beach_auroc": 0.428,
+            "n_pairs": 6859,
+            "n_positive": 1171,
+            "base_rate": 0.1707,
+            "brier": 0.1628,
+            "brier_flat_base_rate": 0.1416,
+            "aucpr": 0.2983,
+            "auroc": 0.5538,
+            "sensitivity_at_spec_0_87": 0.3928,
+            "within_beach_auroc": 0.4262,
             "ci": {
               "within_beach_auroc": [
-                -0.2472,
-                -0.1654
+                -0.2465,
+                -0.1668
               ],
               "auroc": [
-                -0.281,
-                -0.2065
+                -0.279,
+                -0.2078
               ],
               "brier": [
-                0.0378,
-                0.0521
+                0.0381,
+                0.0528
               ]
             }
           }
         }
       },
       "same_day": {
-        "n_pairs": 4917,
-        "n_positive": 917,
-        "base_rate": 0.1865,
-        "brier": 0.1035,
-        "brier_flat_base_rate": 0.1517,
-        "aucpr": 0.6411,
-        "auroc": 0.8455,
-        "sensitivity_at_spec_0_87": 0.6041,
-        "within_beach_auroc": 0.7248,
+        "n_pairs": 4990,
+        "n_positive": 933,
+        "base_rate": 0.187,
+        "brier": 0.1042,
+        "brier_flat_base_rate": 0.152,
+        "aucpr": 0.6395,
+        "auroc": 0.8453,
+        "sensitivity_at_spec_0_87": 0.6045,
+        "within_beach_auroc": 0.7247,
         "reportable": true,
         "head_to_head": {
           "served": {
-            "n_pairs": 3686,
-            "n_positive": 749,
-            "base_rate": 0.2032,
-            "brier": 0.1127,
-            "brier_flat_base_rate": 0.1619,
-            "aucpr": 0.6427,
-            "auroc": 0.8358,
-            "sensitivity_at_spec_0_87": 0.5874,
-            "within_beach_auroc": 0.7414
+            "n_pairs": 3759,
+            "n_positive": 765,
+            "base_rate": 0.2035,
+            "brier": 0.1133,
+            "brier_flat_base_rate": 0.1621,
+            "aucpr": 0.6406,
+            "auroc": 0.8356,
+            "sensitivity_at_spec_0_87": 0.5882,
+            "within_beach_auroc": 0.7407
           },
-          "n_pairs": 3686,
+          "n_pairs": 3759,
           "reportable": true,
           "p_exceed_lookup": {
-            "n_pairs": 3686,
-            "n_positive": 749,
-            "base_rate": 0.2032,
-            "brier": 0.1322,
-            "brier_flat_base_rate": 0.1619,
-            "aucpr": 0.5273,
-            "auroc": 0.7795,
-            "sensitivity_at_spec_0_87": 0.4913,
-            "within_beach_auroc": 0.3712,
+            "n_pairs": 3759,
+            "n_positive": 765,
+            "base_rate": 0.2035,
+            "brier": 0.1323,
+            "brier_flat_base_rate": 0.1621,
+            "aucpr": 0.5275,
+            "auroc": 0.779,
+            "sensitivity_at_spec_0_87": 0.4902,
+            "within_beach_auroc": 0.3673,
             "ci": {
               "within_beach_auroc": [
-                -0.4312,
-                -0.3042
+                -0.4347,
+                -0.3089
               ],
               "auroc": [
-                -0.0776,
-                -0.0415
+                -0.078,
+                -0.0421
               ],
               "brier": [
-                0.0138,
-                0.0251
+                0.0136,
+                0.0245
               ]
             }
           },
           "p_exceed_ml": {
-            "n_pairs": 3686,
-            "n_positive": 749,
-            "base_rate": 0.2032,
-            "brier": 0.11,
-            "brier_flat_base_rate": 0.1619,
-            "aucpr": 0.644,
-            "auroc": 0.8354,
-            "sensitivity_at_spec_0_87": 0.5434,
-            "within_beach_auroc": 0.7523,
+            "n_pairs": 3759,
+            "n_positive": 765,
+            "base_rate": 0.2035,
+            "brier": 0.1106,
+            "brier_flat_base_rate": 0.1621,
+            "aucpr": 0.641,
+            "auroc": 0.8355,
+            "sensitivity_at_spec_0_87": 0.5464,
+            "within_beach_auroc": 0.7502,
             "ci": {
               "within_beach_auroc": [
-                -0.0103,
-                0.0309
+                -0.0113,
+                0.0295
               ],
               "auroc": [
-                -0.0126,
-                0.0099
+                -0.0115,
+                0.0101
               ],
               "brier": [
                 -0.0064,
-                0.0014
+                0.0013
               ]
             }
           },
           "p_exceed_persistence": {
-            "n_pairs": 3686,
-            "n_positive": 749,
-            "base_rate": 0.2032,
-            "brier": 0.1805,
-            "brier_flat_base_rate": 0.1619,
-            "aucpr": 0.3555,
-            "auroc": 0.5926,
-            "sensitivity_at_spec_0_87": 0.4379,
-            "within_beach_auroc": 0.4686,
+            "n_pairs": 3759,
+            "n_positive": 765,
+            "base_rate": 0.2035,
+            "brier": 0.1818,
+            "brier_flat_base_rate": 0.1621,
+            "aucpr": 0.3529,
+            "auroc": 0.5904,
+            "sensitivity_at_spec_0_87": 0.4353,
+            "within_beach_auroc": 0.4681,
             "ci": {
               "within_beach_auroc": [
-                -0.3128,
-                -0.2247
+                -0.312,
+                -0.226
               ],
               "auroc": [
-                -0.2869,
-                -0.2097
+                -0.287,
+                -0.2133
               ],
               "brier": [
-                0.0579,
-                0.0783
+                0.0585,
+                0.0788
               ]
             }
           }
@@ -970,40 +978,40 @@
   },
   "served_metrics": {
     "definition": "Served p_exceed from forecast_history.parquet (final issue per beach-day) scored against observations.parquet worst-sample-per-day; same_day = outcome on the forecast day, forward = first outcome in D+1..D+3 (provably unseen by the forecast).",
-    "history_rows": 153260,
-    "final_forecast_rows": 92896,
-    "history_span_days": 235,
-    "verifiable_fraction": 0.4952,
+    "history_rows": 153677,
+    "final_forecast_rows": 93313,
+    "history_span_days": 236,
+    "verifiable_fraction": 0.4962,
     "window_90d": {
       "same_day": {
-        "n_pairs": 5731,
-        "n_positive": 994,
-        "base_rate": 0.1734,
-        "brier": 0.1004,
-        "brier_flat_base_rate": 0.1434,
-        "aucpr": 0.6126,
-        "auroc": 0.8449,
-        "sensitivity_at_spec_0_87": 0.6026,
-        "within_beach_auroc": 0.7252,
+        "n_pairs": 5644,
+        "n_positive": 996,
+        "base_rate": 0.1765,
+        "brier": 0.1022,
+        "brier_flat_base_rate": 0.1453,
+        "aucpr": 0.6124,
+        "auroc": 0.8445,
+        "sensitivity_at_spec_0_87": 0.6054,
+        "within_beach_auroc": 0.7271,
         "band_operating": {
-          "n_pairs": 5731,
-          "exceedances": 994,
-          "sensitivity": 0.7696,
-          "specificity": 0.7585,
-          "exceedances_shown_low": 229,
-          "false_alarms": 1144
+          "n_pairs": 5644,
+          "exceedances": 996,
+          "sensitivity": 0.7681,
+          "specificity": 0.753,
+          "exceedances_shown_low": 231,
+          "false_alarms": 1148
         }
       },
       "forward_1_3d": {
-        "n_pairs": 13756,
-        "n_positive": 2008,
-        "base_rate": 0.146,
-        "brier": 0.1042,
-        "brier_flat_base_rate": 0.1247,
-        "aucpr": 0.4737,
-        "auroc": 0.7912,
-        "sensitivity_at_spec_0_87": 0.4945,
-        "within_beach_auroc": 0.6158
+        "n_pairs": 13833,
+        "n_positive": 2032,
+        "base_rate": 0.1469,
+        "brier": 0.1052,
+        "brier_flat_base_rate": 0.1253,
+        "aucpr": 0.4708,
+        "auroc": 0.789,
+        "sensitivity_at_spec_0_87": 0.4951,
+        "within_beach_auroc": 0.614
       },
       "calibration_bins": [
         {
@@ -1011,87 +1019,87 @@
             0.0,
             0.05
           ],
-          "n": 7668,
-          "predicted_mean": 0.0244,
-          "actual_rate": 0.0352
+          "n": 7619,
+          "predicted_mean": 0.0243,
+          "actual_rate": 0.036
         },
         {
           "p_range": [
             0.05,
             0.1
           ],
-          "n": 3044,
-          "predicted_mean": 0.0708,
-          "actual_rate": 0.0887
+          "n": 3030,
+          "predicted_mean": 0.0709,
+          "actual_rate": 0.0898
         },
         {
           "p_range": [
             0.1,
             0.2
           ],
-          "n": 2160,
-          "predicted_mean": 0.1413,
-          "actual_rate": 0.1301
+          "n": 2164,
+          "predicted_mean": 0.1414,
+          "actual_rate": 0.1308
         },
         {
           "p_range": [
             0.2,
             0.3
           ],
-          "n": 1139,
-          "predicted_mean": 0.2351,
-          "actual_rate": 0.2046
+          "n": 1151,
+          "predicted_mean": 0.2352,
+          "actual_rate": 0.205
         },
         {
           "p_range": [
             0.3,
             0.7
           ],
-          "n": 3063,
-          "predicted_mean": 0.3852,
-          "actual_rate": 0.27
+          "n": 3110,
+          "predicted_mean": 0.3857,
+          "actual_rate": 0.2714
         },
         {
           "p_range": [
             0.7,
             1.0
           ],
-          "n": 795,
+          "n": 808,
           "predicted_mean": 0.8845,
-          "actual_rate": 0.717
+          "actual_rate": 0.7104
         }
       ]
     },
     "window_30d": {
       "same_day": {
-        "n_pairs": 1369,
-        "n_positive": 399,
-        "base_rate": 0.2915,
-        "brier": 0.1487,
-        "brier_flat_base_rate": 0.2065,
-        "aucpr": 0.6612,
+        "n_pairs": 1430,
+        "n_positive": 408,
+        "base_rate": 0.2853,
+        "brier": 0.1471,
+        "brier_flat_base_rate": 0.2039,
+        "aucpr": 0.6554,
         "auroc": 0.8312,
-        "sensitivity_at_spec_0_87": 0.599,
-        "within_beach_auroc": 0.6883,
+        "sensitivity_at_spec_0_87": 0.598,
+        "within_beach_auroc": 0.7028,
         "band_operating": {
-          "n_pairs": 1369,
-          "exceedances": 399,
-          "sensitivity": 0.8396,
-          "specificity": 0.6247,
-          "exceedances_shown_low": 64,
-          "false_alarms": 364
+          "n_pairs": 1430,
+          "exceedances": 408,
+          "sensitivity": 0.8309,
+          "specificity": 0.6282,
+          "exceedances_shown_low": 69,
+          "false_alarms": 380
         }
       },
       "forward_1_3d": {
         "n_pairs": 3229,
-        "n_positive": 814,
-        "base_rate": 0.2521,
-        "brier": 0.1724,
-        "brier_flat_base_rate": 0.1885,
-        "aucpr": 0.4862,
-        "auroc": 0.7318,
-        "sensitivity_at_spec_0_87": 0.4054,
-        "within_beach_auroc": 0.4634
+        "n_positive": 815,
+        "base_rate": 0.2524,
+        "brier": 0.1739,
+        "brier_flat_base_rate": 0.1887,
+        "aucpr": 0.4823,
+        "auroc": 0.7286,
+        "sensitivity_at_spec_0_87": 0.3951,
+        "within_beach_auroc": 0.481
       },
       "calibration_bins": [
         {
@@ -1099,58 +1107,58 @@
             0.0,
             0.05
           ],
-          "n": 964,
-          "predicted_mean": 0.0261,
-          "actual_rate": 0.0602
+          "n": 1056,
+          "predicted_mean": 0.0253,
+          "actual_rate": 0.0625
         },
         {
           "p_range": [
             0.05,
             0.1
           ],
-          "n": 624,
-          "predicted_mean": 0.0727,
-          "actual_rate": 0.1282
+          "n": 614,
+          "predicted_mean": 0.0725,
+          "actual_rate": 0.1336
         },
         {
           "p_range": [
             0.1,
             0.2
           ],
-          "n": 588,
-          "predicted_mean": 0.1445,
-          "actual_rate": 0.1701
+          "n": 564,
+          "predicted_mean": 0.1446,
+          "actual_rate": 0.1809
         },
         {
           "p_range": [
             0.2,
             0.3
           ],
-          "n": 402,
-          "predicted_mean": 0.2352,
-          "actual_rate": 0.2512
+          "n": 400,
+          "predicted_mean": 0.2354,
+          "actual_rate": 0.2625
         },
         {
           "p_range": [
             0.3,
             0.7
           ],
-          "n": 1203,
-          "predicted_mean": 0.407,
-          "actual_rate": 0.3549
+          "n": 1202,
+          "predicted_mean": 0.4052,
+          "actual_rate": 0.3511
         },
         {
           "p_range": [
             0.7,
             1.0
           ],
-          "n": 346,
-          "predicted_mean": 0.8585,
-          "actual_rate": 0.6503
+          "n": 351,
+          "predicted_mean": 0.8603,
+          "actual_rate": 0.641
         }
       ]
     },
-    "generated_at": "2026-12-13T17:20:51.103830+00:00"
+    "generated_at": "2026-12-14T17:24:23.338147+00:00"
   },
   "release_gate": {
     "enforced": false,
@@ -1161,14 +1169,14 @@
   },
   "ml_training": {
     "ran": false,
-    "skipped_at": "2026-12-13T17:20:51+00:00",
+    "skipped_at": "2026-12-14T17:24:23+00:00",
     "registry_carried_from": "2026-12-12T18:20:09.910013+00:00"
   },
   "forecast_audit": {
-    "generated_at": "2026-12-13T17:21:16.787732+00:00",
+    "generated_at": "2026-12-14T17:24:50.053244+00:00",
     "agreement_rate": 1.0,
     "acute_agreement_rate": 1.0,
-    "acute_advised_beaches": 29,
+    "acute_advised_beaches": 30,
     "chronic_agreement_rate": null,
     "stale_agreement_rate": null,
     "false_negatives": 0,
@@ -1179,81 +1187,81 @@
       "stale": 0,
       "unknown_duration": 0
     },
-    "false_positives": 68,
-    "active_advisories": 47,
+    "false_positives": 70,
+    "active_advisories": 46,
     "risk_threshold": 0.2
   },
   "lab_freshness": {
-    "as_of": "2026-12-13",
+    "as_of": "2026-12-14",
     "stale_count": 6,
     "counties": [
       {
         "county": "East Bay Parks District",
         "eligible": true,
         "newest": "2026-11-25",
-        "age_days": 18,
+        "age_days": 19,
         "cadence_days": 7.0,
         "stale": false,
-        "reason": "fresh: age 18d <= max(14, 3 * 7.0d) = 21d"
+        "reason": "fresh: age 19d <= max(14, 3 * 7.0d) = 21d"
       },
       {
         "county": "Humboldt",
         "eligible": true,
         "newest": "2026-10-29",
-        "age_days": 45,
+        "age_days": 46,
         "cadence_days": 5.0,
         "stale": true,
-        "reason": "stale: age 45d > max(14, 3 * 5.0d) = 15d"
+        "reason": "stale: age 46d > max(14, 3 * 5.0d) = 15d"
       },
       {
         "county": "Los Angeles",
         "eligible": true,
-        "newest": "2026-12-10",
-        "age_days": 3,
+        "newest": "2026-12-12",
+        "age_days": 2,
         "cadence_days": 1.0,
         "stale": false,
-        "reason": "fresh: age 3d <= max(14, 3 * 1.0d) = 14d"
+        "reason": "fresh: age 2d <= max(14, 3 * 1.0d) = 14d"
       },
       {
         "county": "Marin",
         "eligible": true,
         "newest": "2026-10-27",
-        "age_days": 47,
+        "age_days": 48,
         "cadence_days": 1.0,
         "stale": true,
-        "reason": "stale: age 47d > max(14, 3 * 1.0d) = 14d"
+        "reason": "stale: age 48d > max(14, 3 * 1.0d) = 14d"
       },
       {
         "county": "Mendocino",
         "eligible": true,
         "newest": "2026-10-27",
-        "age_days": 47,
+        "age_days": 48,
         "cadence_days": 7.0,
         "stale": true,
-        "reason": "stale: age 47d > max(14, 3 * 7.0d) = 21d"
+        "reason": "stale: age 48d > max(14, 3 * 7.0d) = 21d"
       },
       {
         "county": "Monterey",
         "eligible": true,
         "newest": "2026-12-08",
-        "age_days": 5,
+        "age_days": 6,
         "cadence_days": 2.0,
         "stale": false,
-        "reason": "fresh: age 5d <= max(14, 3 * 2.0d) = 14d"
+        "reason": "fresh: age 6d <= max(14, 3 * 2.0d) = 14d"
       },
       {
         "county": "Orange",
         "eligible": true,
         "newest": "2026-12-02",
-        "age_days": 11,
+        "age_days": 12,
         "cadence_days": 1.0,
         "stale": false,
-        "reason": "fresh: age 11d <= max(14, 3 * 1.0d) = 14d"
+        "reason": "fresh: age 12d <= max(14, 3 * 1.0d) = 14d"
       },
       {
         "county": "San Diego",
         "eligible": true,
-        "newest": "2026-12-11",
+        "newest": "2026-12-12",
         "age_days": 2,
         "cadence_days": 1.0,
         "stale": false,
@@ -1263,64 +1271,64 @@
         "county": "San Francisco",
         "eligible": true,
         "newest": "2026-12-08",
-        "age_days": 5,
+        "age_days": 6,
         "cadence_days": 1.0,
         "stale": false,
-        "reason": "fresh: age 5d <= max(14, 3 * 1.0d) = 14d"
+        "reason": "fresh: age 6d <= max(14, 3 * 1.0d) = 14d"
       },
       {
         "county": "San Luis Obispo",
         "eligible": true,
         "newest": "2026-10-28",
-        "age_days": 46,
+        "age_days": 47,
         "cadence_days": 6.0,
         "stale": true,
-        "reason": "stale: age 46d > max(14, 3 * 6.0d) = 18d"
+        "reason": "stale: age 47d > max(14, 3 * 6.0d) = 18d"
       },
       {
         "county": "San Mateo",
         "eligible": true,
         "newest": "2026-12-07",
-        "age_days": 6,
+        "age_days": 7,
         "cadence_days": 7.0,
         "stale": false,
-        "reason": "fresh: age 6d <= max(14, 3 * 7.0d) = 21d"
+        "reason": "fresh: age 7d <= max(14, 3 * 7.0d) = 21d"
       },
       {
         "county": "Santa Barbara",
         "eligible": true,
         "newest": "2026-11-09",
-        "age_days": 34,
+        "age_days": 35,
         "cadence_days": 5.0,
         "stale": true,
-        "reason": "stale: age 34d > max(14, 3 * 5.0d) = 15d"
+        "reason": "stale: age 35d > max(14, 3 * 5.0d) = 15d"
       },
       {
         "county": "Santa Cruz",
         "eligible": true,
         "newest": "2026-12-07",
-        "age_days": 6,
+        "age_days": 7,
         "cadence_days": 5.0,
         "stale": false,
-        "reason": "fresh: age 6d <= max(14, 3 * 5.0d) = 15d"
+        "reason": "fresh: age 7d <= max(14, 3 * 5.0d) = 15d"
       },
       {
         "county": "Sonoma",
         "eligible": true,
         "newest": "2026-10-19",
-        "age_days": 55,
+        "age_days": 56,
         "cadence_days": 6.0,
         "stale": true,
-        "reason": "stale: age 55d > max(14, 3 * 6.0d) = 18d"
+        "reason": "stale: age 56d > max(14, 3 * 6.0d) = 18d"
       },
       {
         "county": "Ventura",
         "eligible": true,
         "newest": "2026-12-09",
-        "age_days": 4,
+        "age_days": 5,
         "cadence_days": 1.0,
         "stale": false,
-        "reason": "fresh: age 4d <= max(14, 3 * 1.0d) = 14d"
+        "reason": "fresh: age 5d <= max(14, 3 * 1.0d) = 14d"
       }
     ]
   }
