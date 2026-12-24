@@ -1,7 +1,7 @@
 # Model Card: Shorelife `xgb-undersample-ensemble-curated-v0`
 
 ## Deployment Status
-- **Generated at**: 2026-12-23T18:31:58.788645+00:00
+- **Generated at**: 2026-12-24T22:05:32.586155+00:00
 - **Deployment stage**: candidate_ready
 - **Public release eligible**: true
 - **Promotion blocker (latest)**: None
@@ -9,10 +9,10 @@
 ## Headline Metrics (from `system_health.json`)
 
 ### Temporal (held-out time slice)
-- **AUCPR**: 0.708
+- **AUCPR**: 0.711
 - **Brier**: 0.073
-- **Log loss**: 0.255
-- **Calibration slope**: 0.986
+- **Log loss**: 0.253
+- **Calibration slope**: 0.994
 
 ### Deployment (active stations only; recency-filtered roster)
 - **AUCPR**: —
@@ -20,11 +20,11 @@
 - **n_samples**: 0
 
 ### Validation (calibration/training-time slice; not a public headline)
-- **AUCPR**: 0.816
-- **Brier**: 0.071
+- **AUCPR**: 0.835
+- **Brier**: 0.065
 
 ### Spatial (holdouts)
-- **Spatial county AUCPR**: 0.687
+- **Spatial county AUCPR**: 0.681
 - **Spatial county persistence AUCPR**: 0.472
 
 ## Operational Agreement Check
