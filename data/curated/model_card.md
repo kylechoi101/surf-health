@@ -1,7 +1,7 @@
 # Model Card: Shorelife `xgb-undersample-ensemble-curated-v0`
 
 ## Deployment Status
-- **Generated at**: 2026-12-31T23:14:24.549016+00:00
+- **Generated at**: 2027-01-01T18:34:07.066446+00:00
 - **Deployment stage**: candidate_ready
 - **Public release eligible**: true
 - **Promotion blocker (latest)**: None
@@ -9,10 +9,10 @@
 ## Headline Metrics (from `system_health.json`)
 
 ### Temporal (held-out time slice)
-- **AUCPR**: 0.704
-- **Brier**: 0.075
-- **Log loss**: 0.262
-- **Calibration slope**: 0.949
+- **AUCPR**: 0.700
+- **Brier**: 0.076
+- **Log loss**: 0.264
+- **Calibration slope**: 0.960
 
 ### Deployment (active stations only; recency-filtered roster)
 - **AUCPR**: —
@@ -20,12 +20,12 @@
 - **n_samples**: 0
 
 ### Validation (calibration/training-time slice; not a public headline)
-- **AUCPR**: 0.834
-- **Brier**: 0.063
+- **AUCPR**: 0.836
+- **Brier**: 0.064
 
 ### Spatial (holdouts)
-- **Spatial county AUCPR**: 0.695
-- **Spatial county persistence AUCPR**: 0.470
+- **Spatial county AUCPR**: 0.704
+- **Spatial county persistence AUCPR**: 0.471
 
 ## Operational Agreement Check
 Active advisories are decomposed into three pools by age. The overall agreement rate below is dominated by the stale pool (administrative postings the model is not designed to flag), so per-pool numbers are the honest model-quality signal.
